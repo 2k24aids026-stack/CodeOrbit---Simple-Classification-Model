@@ -1,0 +1,29 @@
+CODEORBIT TECH - MACHINE LEARNING INTERNSHIP
+TASK 2: SIMPLE CLASSIFICATION MODEL
+
+Project: Iris Flower Classification
+Algorithm: Logistic Regression
+
+Total records: 150
+Training records: 120
+Testing records: 30
+
+Accuracy: 93.33%
+Precision: 0.9333
+Recall: 0.9333
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        10
+  versicolor       0.90      0.90      0.90        10
+   virginica       0.90      0.90      0.90        10
+
+    accuracy                           0.93        30
+   macro avg       0.93      0.93      0.93        30
+weighted avg       0.93      0.93      0.93        30
+
+Confusion Matrix:
+[[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
